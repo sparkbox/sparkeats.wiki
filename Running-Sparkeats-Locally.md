@@ -3,7 +3,7 @@ Prerequisites:
 * Node
 
 ## Project Set-up
-From the main project directory, run npm install. The project will compile to the dist/ directory.
+From the main project directory, run `npm install`. The project will compile to the dist/ directory.
 
 # Local Development
 `npm run dev` will build and start up the project, watching all handlebars, data, styles, and webpack changes.
