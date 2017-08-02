@@ -23,6 +23,8 @@ First, you need to navigate to the correct data file.
       place-url: [http://www.magicallymarvelousmacrons.com]
       place-website-display: [www.magicallymarvelousmacrons.com]
 ```
+4. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
+
 ### Data Specifications
 * The place key should be the name of the place with dashes replacing any spaces. No spaces are allowed.
 * The city should be the metro area. For example, if you're adding a restaurant that's located in Centerville, use Dayton instead.
