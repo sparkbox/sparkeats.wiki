@@ -33,5 +33,5 @@ First, you need to navigate to the correct data file.
 * The review text can be no longer than TK characters
 * The number of stars must be a whole number from 1 to 5, with 1 being the worst and 5 being highly recommended
 * The dates-visited must be formatted as shown above (mm/dd/yyyy). You may enter up to four.
-* The review image files must be named with the place name, your first name (add a last initial if necessary), and then a number (1 for the first image, 2 for the second, etc.). You may add up to four. You can find instructions for adding images here:
+* The review image files must be named with the place name, your first name (add a last initial if necessary), and then a number (1 for the first image, 2 for the second, etc.). You may add up to four. You can find instructions for adding images here: [https://github.com/sparkbox/appproject2017/wiki/Adding-Images](https://github.com/sparkbox/appproject2017/wiki/Adding-Images)
 * The review-image-alt entries must be entered in the same order as the review-image-file-name entries.
