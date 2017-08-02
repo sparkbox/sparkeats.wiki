@@ -7,7 +7,7 @@
 * Navigate to the correct directory
 * Click the **Upload Files** button in the upper right hand corner
 * You can either drag your image file into the box or click **choose your files**
-* Commit your change (instructions for committing changes:) 
+* Commit your change (instructions for committing changes: [https://github.com/sparkbox/appproject2017/wiki/Committing-Your-Changes](https://github.com/sparkbox/appproject2017/wiki/Committing-Your-Changes)) 
 
 ## Adding a Place Image
 1. The image name must match the place key (magically-marvelous-macarons.jpg)
