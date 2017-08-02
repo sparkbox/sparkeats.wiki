@@ -2,7 +2,7 @@
 First, you need to navigate to the correct data file.
 * If you want to navigate directly to the file, it is stored at `public/data/reviews.yml`
 * If you would rather search for the file:
-    * Click the ***find file*** button next to the big green ***Clone or Download*** button at the top of the page on the right-hand side.
+    * Click the **find file** button next to the big green **Clone or Download** button at the top of the page on the right-hand side.
     * Type "reviews" into the search bar
     * Click on `public/data/reviews.yml`
 
