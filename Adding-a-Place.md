@@ -24,6 +24,7 @@ First, you need to navigate to the correct data file.
       place-website-display: [www.magicallymarvelousmacrons.com]
 ```
 4. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
+5. Don't forget to add your review! ([https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review)).
 
 ### Data Specifications
 * The place key should be the name of the place with dashes replacing any spaces. No spaces are allowed.
