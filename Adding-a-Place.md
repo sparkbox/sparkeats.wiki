@@ -6,7 +6,7 @@ First, you need to navigate to the correct data file.
     * Type "places" into the search bar
     * Click on `public/data/places.yml`
 
-## Now, add some data!
+## Adding data
 1. Copy the data template below. 
 2. Paste it into the bottom of `places.yml`. 
 3. Remove the brackets and their contents, and replace it with your place's data.
