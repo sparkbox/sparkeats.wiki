@@ -30,7 +30,6 @@ First, you need to navigate to the correct data file.
 ### Data Specifications
 * The review key should be your name and then the name of the place with dashes replacing any spaces. No spaces are allowed.
 * The place-id needs to match the place key from the places.yml file. If you need to look that up, there are instructions here for finding the places.yml file: [https://github.com/sparkbox/appproject2017/wiki/Adding-a-Place](https://github.com/sparkbox/appproject2017/wiki/Adding-a-Place)
-* The review text can be no longer than TK characters
 * The number of stars must be a whole number from 1 to 5, with 1 being the worst and 5 being highly recommended
 * The dates-visited must be formatted as shown above (mm/dd/yyyy). You may enter up to four.
 * The review image files must be named with the place name, your first name (add a last initial if necessary), and then a number (1 for the first image, 2 for the second, etc.). You may add up to four. You can find instructions for adding images here: [https://github.com/sparkbox/appproject2017/wiki/Adding-Images](https://github.com/sparkbox/appproject2017/wiki/Adding-Images)
