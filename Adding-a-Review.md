@@ -28,6 +28,7 @@ First, you need to navigate to the correct data file.
         - [Closeup of a pink macaron]
 ```
 4. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
+
 ### Data Specifications
 * The review key should be your name and then the name of the place with dashes replacing any spaces. No spaces are allowed.
 * The place-id needs to match the place key from the places.yml file. If you need to look that up, there are instructions here for finding the places.yml file: [https://github.com/sparkbox/sparkeats/wiki/Adding-a-Place](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Place)
