@@ -7,9 +7,10 @@ First, you need to navigate to the correct data file.
     * Click on `public/data/reviews.yml`
 
 ## Adding data
-1. Copy the data template below. 
-2. Paste it into the bottom of `reviews.yml`. 
-3. Remove the brackets and their contents, and replace it with your place's data.
+1. Click on the pencil icon on the right above the file window to open the editing window.
+2. Copy the data template below. 
+3. Paste it into the bottom of `reviews.yml`. 
+4. Remove the brackets and their contents, and replace it with your place's data.
 
 ```
 [jane-magically-marvelous-macarons]:
@@ -27,7 +28,7 @@ First, you need to navigate to the correct data file.
         - [A plate of beautiful macarons]
         - [Closeup of a pink macaron]
 ```
-4. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
+5. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
 
 ### Data Specifications
 * The review key should be your name and then the name of the place with dashes replacing any spaces. No spaces are allowed.
