@@ -1,4 +1,4 @@
-# Navigating to the Data File
+## Navigating to the Data File
 First, you need to navigate to the correct data file.
 * If you want to navigate directly to the file, it is stored at `public/data/places.yml`
 * If you would rather search for the file:
@@ -6,7 +6,7 @@ First, you need to navigate to the correct data file.
     * Type "places" into the search bar
     * Click on `public/data/places.yml`
 
-# Now, add some data!
+## Now, add some data!
 1. Copy the data template below. 
 2. Paste it into the bottom of `places.yml`. 
 3. Remove the brackets and their contents, and replace it with your place's data.
