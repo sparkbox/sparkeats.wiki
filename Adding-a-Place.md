@@ -7,9 +7,10 @@ First, you need to navigate to the correct data file.
     * Click on `public/data/places.yml`
 
 ## Adding data
-1. Copy the data template below. 
-2. Paste it into the bottom of `places.yml`. 
-3. Remove the brackets and their contents, and replace it with your place's data.
+1. Click on the pencil icon on the right above the file window to open the editing window.
+2. Copy the data template below. 
+3. Paste it into the bottom of `places.yml`. 
+4. Remove the brackets and their contents, and replace it with your place's data.
 
 ```
 [magically-marvelous-macarons]:
@@ -23,8 +24,8 @@ First, you need to navigate to the correct data file.
       place-url: [http://www.magicallymarvelousmacrons.com]
       place-website-display: [www.magicallymarvelousmacrons.com]
 ```
-4. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
-5. Don't forget to add your review! ([https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review)).
+5. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
+6. Don't forget to add your review! ([https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review)).
 
 ### Data Specifications
 * The place key should be the name of the place with dashes replacing any spaces. No spaces are allowed.
