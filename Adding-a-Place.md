@@ -28,7 +28,7 @@ First, you need to navigate to the correct data file.
 6. Don't forget to add your review! ([https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Review)). **🚫 review entered = 🚫 place displayed**
 
 ### Data Specifications
-* The place key should be the name of the place with dashes replacing any spaces. No spaces are allowed.
+* The place key (the first line of your entry) should be the name of the place with dashes replacing any spaces. No spaces are allowed.
 * The city should be the metro area. For example, if you're adding a restaurant that's located in Centerville, use Dayton instead.
 * The phone number must be entered as shown above, with the area code inside parentheses and a dash between the first three digits and the last four.
 * For the place-image, all you need to enter is the name of the image file and the file extension. Instructions for adding your image are located here: 
