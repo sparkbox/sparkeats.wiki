@@ -31,7 +31,7 @@ First, you need to navigate to the correct data file.
 5. Make sure you commit your changes ([https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes](https://github.com/sparkbox/sparkeats/wiki/Committing-Your-Changes)).
 
 ### Data Specifications
-* The review key should be your name and then the name of the place with dashes replacing any spaces. No spaces are allowed.
+* The review key (the first line of your entry) should be your name and then the name of the place with dashes replacing any spaces. No spaces are allowed.
 * The place-id needs to match the place key from the places.yml file. If you need to look that up, there are instructions here for finding the places.yml file: [https://github.com/sparkbox/sparkeats/wiki/Adding-a-Place](https://github.com/sparkbox/sparkeats/wiki/Adding-a-Place)
 * The number of stars must be a whole number from 1 to 5, with 1 being the worst and 5 being highly recommended
 * The dates-visited must be formatted as shown above (mm/dd/yyyy). You may enter up to four.
