@@ -1,14 +1,25 @@
 # Building the Project
 Prerequisites:
-* Node
+* [Node.js](https://nodejs.org/en/)
+* [Homebrew and MySQL](https://gist.github.com/nrollr/3f57fc15ded7dddddcc4e82fe137b58e)
 
 ## Project Set-up
-From the main project directory, run `npm install`. The project will compile to the `dist/` directory.
+
+1. Install Sails.js: `npm install sails -g`
+
+2. From the main project directory, run `npm install`.
+
+3. Start the Homebrew MySQL service: `brew services start mysql`. If this doesn't work see the Homebrew and MySQL prereuisite to make sure that Homebrew and MySQL are installed.
+
+4. Download [Sequel Pro](https://www.sequelpro.com/) to connect to the database.
+
+5. Connect to the development database in Sequel Pro by entering the following connection details and clicking connect.
+* Name: `127.0.0.1`
+* Host: `127.0.0.1`
+* Username: `root`
 
 # Local Development
-`npm run dev` will build and start up the project, watching all handlebars, data, styles, and webpack changes.
-
-`npm test` will run all tests, including validation of all yaml data
+`npm run dev` will build the project locally.
 
 # Deployment
 Right now, the site deploys automatically to eats.seesparkbox.com through Heroku. In order to view the site, however, you will need to log in. The username and password are stored in 1Password.
