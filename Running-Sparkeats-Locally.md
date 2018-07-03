@@ -9,7 +9,7 @@ Prerequisites:
 
 2. From the main project directory, run `npm install`.
 
-3. Start the Homebrew MySQL service: `brew services start mysql`. If this doesn't work see the Homebrew and MySQL prereuisite to make sure that Homebrew and MySQL are installed.
+3. Start the Homebrew MySQL service: `brew services start mysql`. If this doesn't work see the Homebrew and MySQL prerequisite to make sure that Homebrew and MySQL are installed.
 
 4. Download [Sequel Pro](https://www.sequelpro.com/) to connect to the database.
 
