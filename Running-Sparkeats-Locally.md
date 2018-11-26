@@ -14,12 +14,17 @@ Prerequisites:
 4. Download [Sequel Pro](https://www.sequelpro.com/) to connect to the database.
 
 5. Connect to the development database in Sequel Pro by entering the following connection details and clicking connect.
-* Name: `127.0.0.1`
-* Host: `127.0.0.1`
-* Username: `root`
+- Name: `127.0.0.1`
+- Host: `127.0.0.1`
+- Username: `root`
 
 # Local Development
 `npm run dev` will build the project locally.
+
+# Basic auth
+
+- Create a `/.env` folder.
+- Copy the environment variables from `.env.example` to set a basic access authentication username and password for development.
 
 # Deployment
 Right now, the site deploys automatically to eats.seesparkbox.com through Heroku. In order to view the site, however, you will need to log in. The username and password are stored in 1Password.
