@@ -28,7 +28,7 @@
 ## Seeding data
 To propagate data in your database, assign an environmental variable of `CLEARDB_DATABASE_URL` to the URL of your local development database. For example, if you have a username of `MyUsername` and a password of `MyPassword`, your `.env` might contain the following:
 
-`CLEARDB_DATABASE_URL=mysql://MyUsername:MyPassword@localhost:3306/sparkeats` (Omit `:MyPassword` if not using a password`.
+`CLEARDB_DATABASE_URL=mysql://MyUsername:MyPassword@localhost:3306/sparkeats` (Omit `:MyPassword` if not using a password.
 
 To seed the data, first download the migrate CLI by running `npm install knex -g`. Once installed, run `knex migrate:latest` to seed the data.
 
